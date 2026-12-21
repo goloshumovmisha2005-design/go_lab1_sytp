@@ -1,0 +1,4 @@
+ok  	example.org/go-course/standcheck/cmd/standcheck	0.002s
+standcheck: ready (linux/amd64)
+toolchain: go1.26.7-X:nodwarf5
+CHECK OK
